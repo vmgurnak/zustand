@@ -2,6 +2,7 @@ import { create, type StateCreator } from 'zustand';
 import { createJSONStorage, persist, devtools } from 'zustand/middleware';
 import { immer } from 'zustand/middleware/immer';
 
+// interface
 interface ITodo {
   id: number;
   todo: string;
@@ -21,6 +22,8 @@ interface initialState {
 }
 
 interface ITodoState extends initialState, IActions {}
+
+// initialState;
 
 const initialState: initialState = {
   todos: [],
