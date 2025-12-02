@@ -6,14 +6,14 @@ interface IActions {
   decrement: () => void;
 }
 
-interface initialState {
+interface IinitialState {
   count: number;
   newCount: number;
 }
 
-interface ICounterState extends initialState, IActions {}
+interface ICounterState extends IinitialState, IActions {}
 
-const initialState: initialState = {
+const initialState: IinitialState = {
   count: 0,
   newCount: 5,
 };

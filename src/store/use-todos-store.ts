@@ -16,16 +16,16 @@ interface IActions {
   deleteTodo: (id: number) => void;
 }
 
-interface initialState {
+interface IinitialState {
   todos: ITodo[];
   isLoading: boolean;
 }
 
-interface ITodoState extends initialState, IActions {}
+interface ITodoState extends IinitialState, IActions {}
 
 // initialState;
 
-const initialState: initialState = {
+const initialState: IinitialState = {
   todos: [],
   isLoading: false,
 };
